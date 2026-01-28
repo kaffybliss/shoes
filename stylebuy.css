@@ -1,0 +1,122 @@
+.flip{
+    text-align: center;
+    padding: 10px;
+    background-color: whitesmoke;
+}
+.wee{
+    padding: 40px;
+    padding-top: 40px;
+    padding-bottom: 70px;
+    /* padding-left: 20px; */
+ }
+ img{
+    padding-top: 15px;
+ }
+.hello p{
+    /* background-color: rgb(211, 243, 199);
+    padding: 10px; */
+    color: rgb(3, 0, 0);
+}
+.nelly{
+    background-color: rgb(143, 138, 133);
+}
+.hello{
+    /* background-color: rgb(247, 250, 247); */
+    padding: 10px;
+}
+/* a.add{
+    border-radius: 15px;
+    background-color: antiquewhite;
+    padding: 20px;
+} */
+.hello a{
+    background-color: antiquewhite;
+    padding: 8px;
+    text-align: center;
+    text-decoration: none;
+    color: rgb(12, 11, 11);
+    /* display: block; */
+    border-radius: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    .mage{
+        display: flex;
+        justify-content: space-between;
+        /* padding-bottom: 35px; */
+        background-color: #676868;
+        padding-top: 40px;
+        padding: 60px;
+        /* box-shadow: 15px 15px 15px; */
+     }
+    /* .mage:hover{
+        background-color: #dae2be;
+     }   */
+     
+    .image img{
+      /* border-radius: 8px; */
+      /* box-shadow: 15px 15px 15px; */
+      size: 100px;
+      padding: 10px;
+      /* background-color: rgb(141, 145, 148); */
+      transition: all ease-out .30s;
+      transform: scale(1);
+      overflow-y: hidden;
+      
+      /* padding: 6px; */
+     } 
+     .last{
+        text-align: center;
+        background-color:  #676868;
+        color: rgb(244, 248, 248);
+        padding-bottom: 30px;
+     }
+.us{
+    /* display: flex;
+    justify-content: space-between; */
+    background-color: rgb(228, 236, 208);
+    padding: 10px;
+}
+.dem p{
+    /* text-align: center; */
+    border-radius: 10px;
+
+}
+.dem{
+    padding-top: 40px;
+}
+.footer{
+    background-color: rgb(124, 122, 120);
+    color: rgb(247, 243, 243);
+    padding: 70px;
+    /* padding-top: 20px; */
+    /* width: 900px;    */
+ }
+
+ 
+.main-footer{
+float: right;
+ }
+.main-footer{
+    width: 237.5px;
+    font-family: sans-serif;
+ }
+.main-footer>ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+ }
+.main-footer>ul>li>a{
+text-decoration: none;
+color: white;
+font-family: sans-serif;
+font-size: small;
+/* display: block; */
+ } 
+.company p{
+font-size: small;
+ }
+.company a{
+    color: aqua;
+    text-decoration: none;
+    font-size: small;
+}

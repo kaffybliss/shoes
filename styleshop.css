@@ -1,0 +1,140 @@
+
+.flip{
+    text-align: center;
+    padding: 10px;
+    background-color: whitesmoke;
+}
+.car h4{
+    color: white;
+    background-color: black;
+    padding: 8px;
+}
+.cam i{
+    background-color: rgb(17, 18, 19);
+    padding: 10px;
+
+}
+.my{
+    padding-top: 20px;
+    background-color: antiquewhite;
+}
+.mee{
+    display: flex;
+    justify-content: space-between;
+}
+.mage{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    background-color: rgb(255, 254, 254);
+  
+ }
+ .myy{
+    background-color: aliceblue;
+    padding: 40px;
+    /* padding-top:  50px; */
+ }
+ .image img{
+  /* border-radius: 8px; */
+  /* box-shadow: 3px 3px 3px; */
+  /* size: 100px; */
+  /* height: 200px; */
+  /* width: 280px; */
+  
+  padding: 10px;
+ } 
+ .cadyb p{
+    background-color: rgb(106, 112, 124);
+    color: white;
+    padding: 8px;
+    text-align: left;
+    
+ }
+.cadyb2 p{
+background-color: rgb(151, 148, 139);
+padding: 8px;
+ }
+p.mmm{
+background-color: aqua;
+ }
+p.lll{
+background-color: rosybrown;
+}
+p.www{
+    background-color: rgb(215, 250, 250);
+}
+p.lu{
+background-color: salmon;
+}
+p.ly{
+background-color: slateblue;
+}
+.car p{
+    background-color: rgb(95, 89, 89);
+    padding: 5px;
+    color: white;
+}
+.carn p{
+    background-color: rgb(131, 131, 117);
+    color: white;
+}
+.emm{
+    background-color: rgb(46, 44, 44);
+    
+}
+.ray{
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+.footer{
+    background-color: rgb(124, 122, 120);
+    color: rgb(247, 243, 243);
+    padding: 70px;
+    /* padding-top: 20px; */
+    /* width: 900px;    */
+ }
+
+ 
+.main-footer{
+float: right;
+ }
+.main-footer{
+    width: 237.5px;
+    font-family: sans-serif;
+ }
+.main-footer>ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+ }
+.main-footer>ul>li>a{
+text-decoration: none;
+color: white;
+font-family: sans-serif;
+font-size: small;
+/* display: block; */
+ } 
+.company p{
+font-size: small;
+ }
+.company a{
+    color: aqua;
+    text-decoration: none;
+    font-size: small;
+}
+.kaf{
+        height: 60vh;
+        background:linear-gradient(rgba(0, 0, 0, 0.3),rgba(0, 0, 0, 0.3)),url(image/shoe-min.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        color: rgb(240, 247, 243);
+
+}
+.search{
+    /* background-color: antiquewhite; */
+    padding-top: 6px;
+    padding: 8px;
+}
+ 
